@@ -126,3 +126,10 @@ Pre-publish check (run `python3 /workspace/valley-weekend/substack-reference/che
 - about 600 to 700 words
 - no bare URLs; every link sits on a name
 If the check fails, or the Substack preview doesn't look like the Nov 13 post, save a draft instead of sending and tell Derek.
+
+## Substack email check (added 2026-12-25)
+Substack posts are made in the signed-in browser: open the committed `issues/<date>/substack.html`, copy the rendered page, paste it into the Substack editor, and publish with email delivery on ("Publish and send to everyone now"), never "publish to web only".
+
+The public post page cannot show whether the email went out. Confirm it from Derek's personal Gmail (dvdbosch@gmail.com), which gets every issue email: search `from:thevalleyweekender.substack.com subject:"The Valley Weekender"` and check that an email with this week's title arrived at the post's publish time. If it did not, say so plainly to Derek instead of reporting that it went to subscribers.
+
+The subscriber count is public at https://substack.com/@thevalleyweekender (it read 9 subscribers on Dec 25, 2026). The "Free subs" number in Substack's daily post stats email counts only new subscribers gained from that post, not the total.
